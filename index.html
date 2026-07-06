@@ -686,7 +686,7 @@ footer .top:hover path{stroke:#14120f}
 "use strict";
 var touch = matchMedia('(hover:none)').matches;
 
-/* ---------- запасные картинки: Unsplash → Pexels → Picsum → заглушка ---------- */
+/* ---------- запасные картинки: Pexels → Picsum → заглушка ---------- */
 var PEXELS = [
   "https://images.pexels.com/photos/1080721/pexels-photo-1080721.jpeg?auto=compress&cs=tinysrgb&w=1200",
   "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=1200",
@@ -943,4 +943,11 @@ document.getElementById('lead').addEventListener('submit',function(e){
   document.getElementById('form-ok').style.display='block';
 });
 
-/* -------
+/* ---------- наверх ---------- */
+document.getElementById('totop').addEventListener('click',function(){
+  scrollTo({top:0,behavior:'smooth'});
+});
+})();
+</script>
+</body>
+</html>
